@@ -1,0 +1,1 @@
+Prepared by **Emil Safier** for _**Quantum Films Software**_.  
